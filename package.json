@@ -1,7 +1,7 @@
 {
-  "name": "school-management-system",
+  "name": "hamburger-shop-management",
   "version": "1.0.0",
-  "description": "学校管理システムのモック画面",
+  "description": "ハンバーガーショップ管理システム",
   "private": true,
   "dependencies": {
     "@emotion/react": "^11.11.1",
